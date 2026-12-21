@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: docforge
+  datasource:
+    url: jdbc:postgresql://localhost:5432/docforge
+    username: docforge
+    password: docforge
+  jpa:
+    hibernate:
+      ddl-auto: validate   # change to validate in Block 3
+    show-sql: true
+  flyway:
+    enabled: true
