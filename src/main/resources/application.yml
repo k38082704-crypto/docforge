@@ -9,5 +9,8 @@ spring:
     hibernate:
       ddl-auto: validate   # change to validate in Block 3
     show-sql: true
+    open-in-view: false
   flyway:
     enabled: true
+server:
+  port: 8080
